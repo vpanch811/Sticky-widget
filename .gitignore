@@ -1,0 +1,7 @@
+# Windows build outputs
+*.exe
+*.dll
+*.pdb
+bin/
+obj/
+.vs/
